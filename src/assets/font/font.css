@@ -1,0 +1,69 @@
+@font-face {
+  font-family: 'PangMenZhengDao';
+  src: url('./庞门正道标题体.ttf');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'YouSheBiaoTiHei';
+  src: url('./YouSheBiaoTiHei.ttf');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Alibaba-PuHuiTi-B';
+  src: url('./Alibaba-PuHuiTi/Alibaba-PuHuiTi-Bold.ttf');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Alibaba-PuHuiTi-H';
+  src: url('./Alibaba-PuHuiTi/Alibaba-PuHuiTi-Heavy.ttf');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Alibaba-PuHuiTi-L';
+  src: url('./Alibaba-PuHuiTi/Alibaba-PuHuiTi-Light.ttf');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Alibaba-PuHuiTi-M';
+  src: url('./Alibaba-PuHuiTi/Alibaba-PuHuiTi-Medium.ttf');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Alibaba-PuHuiTi-R';
+  src: url('./Alibaba-PuHuiTi/Alibaba-PuHuiTi-Regular.ttf');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'SourceHanSansCN-Regular';
+  src: url('./SourceHanSansCN/SourceHanSansCN-Regular.otf');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'SourceHanSansCN-Medium';
+  src: url('./SourceHanSansCN/SourceHanSansCN-Medium.otf');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'SourceHanSansCN-Normal';
+  src: url('./SourceHanSansCN/SourceHanSansCN-Normal.otf');
+  font-weight: normal;
+  font-style: normal;
+}
